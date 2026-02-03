@@ -9,8 +9,8 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "eslint": "8.47.0",
-    "eslint-config-next": "13.4.13",
+    "eslint": "9.39.2",
+    "eslint-config-next": "16.1.6",
     "framer-motion": "^10.15.1",
     "gsap": "^3.12.2",
     "next": "13.4.13",
